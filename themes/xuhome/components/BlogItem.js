@@ -1,5 +1,6 @@
 import TwikooCommentCount from '@/components/TwikooCommentCount'
 import SmartLink from '@/components/SmartLink'
+import NotionIcon from '@/components/NotionIcon'
 
 export default function BlogItem({ post }) {
   const date = post.date?.start_date || post.createdTime
@@ -12,8 +13,12 @@ export default function BlogItem({ post }) {
             {date?.slice(0, 10)}
           </div>
 
-          <h2 className='text-xl font-black text-slate-900 dark:text-slate-100 group-hover:text-[#0284c7] transition-colors mb-2'>
-            {post.title}
+          <h2 className='text-xl font-black text-slate-900 dark:text-slate-100 group-hover:text-[#0284c7] transition-colors mb-2 flex items-center gap-2'>
+            <NotionIcon
+              icon={post.pageIcon}
+              className='w-5 h-5 inline-block shrink-0'
+            />
+            <span>{post.title}</span>
           </h2>
 
           {post.summary && (
