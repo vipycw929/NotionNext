@@ -12,7 +12,7 @@ const CONFIG = {
   XUHOME_MENU_ARCHIVE: false, // 显示归档入口
   XUHOME_MENU_TAG: false, // 显示标签入口
   XUHOME_MENU_SEARCH: true, // 显示搜索入口
-  XUHOME_SIDEBAR: false, // 桌面端显示侧边栏
+  XUHOME_SIDEBAR: true, // 桌面端显示侧边栏
   XUHOME_ARTICLE_RECOMMEND_POSTS: false, // 文章页显示推荐内容
   XUHOME_UPTIME_ENABLE: false, // 显示站点运行时长
   XUHOME_UPTIME_TITLE: 'Running',
