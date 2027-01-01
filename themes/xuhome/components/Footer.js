@@ -1,6 +1,5 @@
 import { siteConfig } from '@/lib/config'
 import AnalyticsBusuanzi from '@/components/AnalyticsBusuanzi'
-import PoweredBy from '@/components/PoweredBy'
 
 export default function Footer(props) {
   return (
@@ -10,17 +9,6 @@ export default function Footer(props) {
           {'\u00A9'} {new Date().getFullYear()} {siteConfig('AUTHOR')}
         </span>
         <span className='text-slate-500 dark:text-slate-400 font-semibold normal-case tracking-normal flex items-center gap-x-2'>
-          <PoweredBy />
-          <span className='text-slate-300 dark:text-slate-600'>|</span>
-          <a
-            href='https://github.com/govmoe/XuHome-Theme'
-            target='_blank'
-            rel='noopener noreferrer'
-            className='text-slate-400 dark:text-slate-500 hover:text-[#0284c7] transition-colors no-underline'
-          >
-            XuHome Theme
-          </a>
-          <span className='text-slate-300 dark:text-slate-600'>|</span>
           <AnalyticsBusuanzi />
         </span>
       </div>
